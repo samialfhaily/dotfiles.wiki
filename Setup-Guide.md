@@ -17,7 +17,7 @@ $ /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/
 Clone the repository
 
 ```zsh
-$ git clone --recursive --bare https://github.com/majd/dotfiles ~/.dotfiles
+$ git clone --recursive --bare https://github.com/samialfhaily/dotfiles ~/.dotfiles
 ```
 
 Checkout repository
