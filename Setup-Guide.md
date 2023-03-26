@@ -17,7 +17,7 @@ Install Homebrew
 Clone the repository
 
 ```zsh
-git clone --recursive --bare https://github.com/samialfhaily/dotfiles ~/.dotfiles
+git clone --recursive --bare git@github.com:samialfhaily/dotfiles.git ~/.dotfiles
 ```
 
 Checkout repository
