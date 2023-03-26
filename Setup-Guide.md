@@ -23,9 +23,9 @@ git clone --recursive --bare git@github.com:samialfhaily/dotfiles.git ~/.dotfile
 Checkout repository
 
 ```zsh
-alias config='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
-config config --local status.showUntrackedFiles no
-config checkout
+alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
+dotfiles config --local status.showUntrackedFiles no
+dotfiles checkout
 ```
 
 Install dependencies
